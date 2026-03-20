@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "SafeHer",
+    "slug": "safeher",
+    "version": "1.0.0",
+    "scheme": "safeher",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#0A0F1E" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.safeher.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SafeHer needs your location to find safe routes near you.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Guardian Mode needs background location to monitor your trip."
+      }
+    },
+    "android": {
+      "package": "com.safeher.app",
+      "adaptiveIcon": { "backgroundColor": "#0A0F1E" },
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-location", {
+        "locationAlwaysAndWhenInUsePermission": "SafeHer Guardian Mode needs background access."
+      }]
+    ],
+    "experiments": { "typedRoutes": true }
+  }
+}
